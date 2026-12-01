@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Butter Croissant | Daybreak Coffee</title>
+  <meta name="description" content="Customize your Butter Croissant and add it to your Daybreak Coffee pickup order.">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Site header -->
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="icon-btn back-link" href="../menu.html" aria-label="Back to menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a class="logo" href="../index.html" aria-label="Daybreak Coffee home"><svg class="logo__icon" viewBox="0 0 32 20" width="30" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 17a12 12 0 0 1 24 0"/><path d="M1 17h30"/><path d="M16 1v3M6 5l2 2M26 5l-2 2"/></svg><span>daybreak</span></a>
+      <nav class="main-nav" aria-label="Main">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link is-active" href="../menu.html">Menu</a></li>
+          <li><a class="main-nav__link" href="../visit.html">Visit</a></li>
+          <li><a class="main-nav__link" href="../reserve.html">Reserve</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="../order.html" aria-label="Your order"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
+
+        <!-- Mobile menu: native details/summary, no script needed -->
+        <details class="menu-toggle">
+          <summary class="icon-btn"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Full menu</span></summary>
+          <nav class="site-menu" aria-label="Site">
+            <div class="container">
+              <ul class="site-menu__list">
+                <li><a class="site-menu__link" href="../index.html">Home</a></li>
+                <li><a class="site-menu__link" href="../menu.html">Menu &amp; Order Ahead</a></li>
+                <li><a class="site-menu__link" href="../order.html">Your Order</a></li>
+                <li><a class="site-menu__link" href="../visit.html">Visit &amp; Hours</a></li>
+                <li><a class="site-menu__link" href="../reserve.html">Reserve a Table</a></li>
+              </ul>
+              <p class="site-menu__contact">412 Maple Ave, Charlotte, NC · <a href="tel:+17045550182">(704) 555-0182</a></p>
+            </div>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="item-layout container">
+    <div class="item-art">
+      <img src="../images/pastry.svg" alt="Illustration of a Butter Croissant" width="168" height="168">
+    </div>
+
+    <div class="page">
+      <div class="item-head">
+        <h1>Butter Croissant</h1>
+        <p class="price">$3.50</p>
+      </div>
+      <p class="item-desc">Laminated by hand with cultured butter and baked every morning before we open.</p>
+
+      <!-- Customization form: submits to the order page -->
+      <form class="item-form" action="../order.html" method="get">
+        <input type="hidden" name="item" value="butter-croissant">
+        <label class="toggle-row">
+          <span>Warm it up <span class="muted">Free</span></span>
+          <input class="toggle" type="checkbox" name="warm" value="yes" role="switch">
+        </label>
+
+        <div class="qty-row">
+          <div class="qty-field">
+            <label class="qty-field__label" for="qty">Qty</label>
+            <input class="qty-field__input" id="qty" name="qty" type="number" inputmode="numeric" min="1" max="10" value="1" required>
+          </div>
+          <button class="btn btn--primary" type="submit">Add to Order</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner container">
+      <p class="site-footer__logo">daybreak</p>
+      <address>
+        412 Maple Ave, Charlotte, NC 28203<br>
+        <a href="tel:+17045550182">(704) 555-0182</a> · <a href="mailto:hello@daybreak.coffee">hello@daybreak.coffee</a>
+      </address>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <ul>
+          <li><a href="../menu.html">Menu</a></li>
+          <li><a href="../visit.html">Hours</a></li>
+          <li><a href="../reserve.html">Reserve</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

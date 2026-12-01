@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Daybreak Coffee</title>
+  <meta name="description" content="Coffee, tea, bakery and seasonal drinks from Daybreak Coffee, available to order ahead for pickup.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="menu-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Site header -->
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="logo" href="index.html" aria-label="Daybreak Coffee home"><svg class="logo__icon" viewBox="0 0 32 20" width="30" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 17a12 12 0 0 1 24 0"/><path d="M1 17h30"/><path d="M16 1v3M6 5l2 2M26 5l-2 2"/></svg><span>daybreak</span></a>
+      <nav class="main-nav" aria-label="Main">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="menu.html" aria-current="page">Menu</a></li>
+          <li><a class="main-nav__link" href="visit.html">Visit</a></li>
+          <li><a class="main-nav__link" href="reserve.html">Reserve</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="order.html" aria-label="Your order"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
+
+        <!-- Mobile menu: native details/summary, no script needed -->
+        <details class="menu-toggle">
+          <summary class="icon-btn"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Full menu</span></summary>
+          <nav class="site-menu" aria-label="Site">
+            <div class="container">
+              <ul class="site-menu__list">
+                <li><a class="site-menu__link" href="index.html">Home</a></li>
+                <li><a class="site-menu__link" href="menu.html">Menu &amp; Order Ahead</a></li>
+                <li><a class="site-menu__link" href="order.html">Your Order</a></li>
+                <li><a class="site-menu__link" href="visit.html">Visit &amp; Hours</a></li>
+                <li><a class="site-menu__link" href="reserve.html">Reserve a Table</a></li>
+              </ul>
+              <p class="site-menu__contact">412 Maple Ave, Charlotte, NC · <a href="tel:+17045550182">(704) 555-0182</a></p>
+            </div>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page container">
+    <h1 class="page-title">Menu</h1>
+    <p class="page-intro">Order ahead for pickup at the counter. Tap any item to customize it.</p>
+
+    <!-- Category jump links (active chip handled with :target in CSS) -->
+    <nav class="category-nav" aria-label="Menu categories">
+      <ul class="chip-list">
+        <li><a class="chip chip--coffee" href="#coffee">Coffee</a></li>
+        <li><a class="chip chip--tea" href="#tea">Tea</a></li>
+        <li><a class="chip chip--bakery" href="#bakery">Bakery</a></li>
+        <li><a class="chip chip--seasonal" href="#seasonal">Seasonal</a></li>
+      </ul>
+    </nav>
+
+        <section class="menu-section" id="coffee" aria-labelledby="coffee-title">
+          <h2 class="section__title" id="coffee-title">Coffee</h2>
+          <ul class="menu-list">
+            <li>
+              <a class="menu-item" href="items/maple-oat-latte.html">
+                <img class="menu-item__img" src="images/cup-caramel.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Maple Oat Latte <span class="tag">Seasonal</span></span>
+                  <span class="menu-item__desc">Espresso, oat milk, house maple syrup</span>
+                  <span class="menu-item__price">$5.25</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/cappuccino.html">
+                <img class="menu-item__img" src="images/cup-dark.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Cappuccino</span>
+                  <span class="menu-item__desc">Double shot, equal parts foam</span>
+                  <span class="menu-item__price">$4.50</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/cold-brew.html">
+                <img class="menu-item__img" src="images/cup-dark.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Cold Brew</span>
+                  <span class="menu-item__desc">Steeped 18 hours, smooth &amp; bold</span>
+                  <span class="menu-item__price">$4.25</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/cortado.html">
+                <img class="menu-item__img" src="images/cup-caramel.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Cortado</span>
+                  <span class="menu-item__desc">Espresso cut with warm milk</span>
+                  <span class="menu-item__price">$4.00</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/drip-coffee.html">
+                <img class="menu-item__img" src="images/cup-dark.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Drip Coffee</span>
+                  <span class="menu-item__desc">Rotating single origin</span>
+                  <span class="menu-item__price">$3.00</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-section" id="tea" aria-labelledby="tea-title">
+          <h2 class="section__title" id="tea-title">Tea</h2>
+          <ul class="menu-list">
+            <li>
+              <a class="menu-item" href="items/chai-latte.html">
+                <img class="menu-item__img" src="images/cup-tea.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Chai Latte</span>
+                  <span class="menu-item__desc">Black tea, ginger, cardamom, steamed milk</span>
+                  <span class="menu-item__price">$4.75</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/jasmine-green.html">
+                <img class="menu-item__img" src="images/cup-tea.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Jasmine Green Tea</span>
+                  <span class="menu-item__desc">Whole-leaf green tea with jasmine</span>
+                  <span class="menu-item__price">$3.25</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/mint-tisane.html">
+                <img class="menu-item__img" src="images/cup-tea.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Fresh Mint Tea</span>
+                  <span class="menu-item__desc">Caffeine-free, garden mint leaves</span>
+                  <span class="menu-item__price">$3.25</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-section" id="bakery" aria-labelledby="bakery-title">
+          <h2 class="section__title" id="bakery-title">Bakery</h2>
+          <ul class="menu-list">
+            <li>
+              <a class="menu-item" href="items/butter-croissant.html">
+                <img class="menu-item__img" src="images/pastry.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Butter Croissant</span>
+                  <span class="menu-item__desc">Flaky, all-butter, baked each morning</span>
+                  <span class="menu-item__price">$3.50</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/blueberry-muffin.html">
+                <img class="menu-item__img" src="images/pastry.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Blueberry Muffin</span>
+                  <span class="menu-item__desc">Wild blueberries, brown sugar crumb</span>
+                  <span class="menu-item__price">$3.25</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/banana-bread.html">
+                <img class="menu-item__img" src="images/pastry.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Banana Bread</span>
+                  <span class="menu-item__desc">Thick slice with toasted walnuts</span>
+                  <span class="menu-item__price">$3.75</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-section" id="seasonal" aria-labelledby="seasonal-title">
+          <h2 class="section__title" id="seasonal-title">Seasonal</h2>
+          <ul class="menu-list">
+            <li>
+              <a class="menu-item" href="items/gingerbread-cortado.html">
+                <img class="menu-item__img" src="images/cup-seasonal.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Gingerbread Cortado</span>
+                  <span class="menu-item__desc">Cortado with house gingerbread syrup</span>
+                  <span class="menu-item__price">$4.75</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="items/spiced-cider.html">
+                <img class="menu-item__img" src="images/cup-seasonal.svg" alt="" width="56" height="56">
+                <span class="menu-item__text">
+                  <span class="menu-item__name">Spiced Apple Cider</span>
+                  <span class="menu-item__desc">Local cider mulled with cinnamon</span>
+                  <span class="menu-item__price">$4.25</span>
+                </span>
+                <span class="menu-item__add" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                <span class="visually-hidden">Customize and add</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+  </main>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner container">
+      <p class="site-footer__logo">daybreak</p>
+      <address>
+        412 Maple Ave, Charlotte, NC 28203<br>
+        <a href="tel:+17045550182">(704) 555-0182</a> · <a href="mailto:hello@daybreak.coffee">hello@daybreak.coffee</a>
+      </address>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="visit.html">Hours</a></li>
+          <li><a href="reserve.html">Reserve</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

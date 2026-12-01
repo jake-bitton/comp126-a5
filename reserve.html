@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve a Table | Daybreak Coffee</title>
+  <meta name="description" content="Reserve a work table, window seat or lounge spot at Daybreak Coffee.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Site header -->
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="icon-btn back-link" href="visit.html" aria-label="Back to visit and hours"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <a class="logo" href="index.html" aria-label="Daybreak Coffee home"><svg class="logo__icon" viewBox="0 0 32 20" width="30" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 17a12 12 0 0 1 24 0"/><path d="M1 17h30"/><path d="M16 1v3M6 5l2 2M26 5l-2 2"/></svg><span>daybreak</span></a>
+      <nav class="main-nav" aria-label="Main">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="menu.html">Menu</a></li>
+          <li><a class="main-nav__link" href="visit.html">Visit</a></li>
+          <li><a class="main-nav__link" href="reserve.html" aria-current="page">Reserve</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="order.html" aria-label="Your order"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
+
+        <!-- Mobile menu: native details/summary, no script needed -->
+        <details class="menu-toggle">
+          <summary class="icon-btn"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Full menu</span></summary>
+          <nav class="site-menu" aria-label="Site">
+            <div class="container">
+              <ul class="site-menu__list">
+                <li><a class="site-menu__link" href="index.html">Home</a></li>
+                <li><a class="site-menu__link" href="menu.html">Menu &amp; Order Ahead</a></li>
+                <li><a class="site-menu__link" href="order.html">Your Order</a></li>
+                <li><a class="site-menu__link" href="visit.html">Visit &amp; Hours</a></li>
+                <li><a class="site-menu__link" href="reserve.html">Reserve a Table</a></li>
+              </ul>
+              <p class="site-menu__contact">412 Maple Ave, Charlotte, NC · <a href="tel:+17045550182">(704) 555-0182</a></p>
+            </div>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page container">
+    <h1 class="page-title">Reserve a Table</h1>
+    <p class="page-intro">Work tables hold up to 2 hours. We'll save your spot for 15 minutes.</p>
+
+    <div class="split">
+      <!-- Reservation form (native HTML validation) -->
+      <form action="reservation-confirmed.html" method="get">
+        <fieldset>
+          <legend class="label">Day</legend>
+          <div class="segmented">
+            <label class="segmented__option choice"><input class="choice-input" type="radio" name="day" value="today" checked><span>Today</span></label>
+            <label class="segmented__option choice"><input class="choice-input" type="radio" name="day" value="tomorrow"><span>Tomorrow</span></label>
+            <label class="segmented__option choice"><input class="choice-input" type="radio" name="day" value="saturday"><span>Saturday</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field-pair">
+          <div class="field">
+            <label class="field__label" for="res-time">Time</label>
+            <select class="input" id="res-time" name="time" aria-describedby="res-time-hint">
+              <option value="08:00">8:00 AM</option>
+              <option value="08:30">8:30 AM</option>
+              <option value="09:00">9:00 AM</option>
+              <option value="09:30">9:30 AM</option>
+              <option value="10:00" selected>10:00 AM</option>
+              <option value="10:30">10:30 AM</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="11:30">11:30 AM</option>
+              <option value="12:00">12:00 PM</option>
+              <option value="12:30">12:30 PM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="13:30">1:30 PM</option>
+              <option value="14:00">2:00 PM</option>
+              <option value="14:30">2:30 PM</option>
+              <option value="15:00">3:00 PM</option>
+              <option value="15:30">3:30 PM</option>
+              <option value="16:00">4:00 PM</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="res-guests">Guests</label>
+            <select class="input" id="res-guests" name="guests">
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+        </div>
+        <p class="hint" id="res-time-hint">Sunday seating ends at 1:00 PM.</p>
+
+        <fieldset>
+          <legend class="label">Seating</legend>
+          <div class="chip-list">
+            <label class="choice"><input class="choice-input" type="radio" name="seating" value="work-table" checked><span class="chip">Work table</span></label>
+            <label class="choice"><input class="choice-input" type="radio" name="seating" value="window"><span class="chip">Window</span></label>
+            <label class="choice"><input class="choice-input" type="radio" name="seating" value="lounge"><span class="chip">Lounge</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="field__label" for="res-name">Name</label>
+          <input class="input" id="res-name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="res-contact">Phone or email</label>
+          <input class="input" id="res-contact" name="contact" type="text" autocomplete="email" placeholder="For your confirmation" required
+                 pattern="[^@\s]+@[^@\s]+\.[^@\s]+|[\d\s\(\)+.\-]{10,}"
+                 title="Enter an email address or a phone number with at least 10 digits" aria-describedby="res-contact-hint">
+          <p class="hint" id="res-contact-hint">An email address or a 10-digit phone number.</p>
+        </div>
+
+        <div class="btn-stack">
+          <button class="btn btn--primary btn--block" type="submit">Confirm Reservation</button>
+        </div>
+      </form>
+
+      <!-- Helpful info beside the form -->
+      <aside class="split__aside" aria-labelledby="before-title">
+        <h2 class="label" id="before-title">Before you come</h2>
+        <ul class="perks">
+          <li class="perk"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.2" r="1" fill="currentColor"/></svg> Free Wi-Fi</li>
+          <li class="perk"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0V8zM12 17v4"/></svg> Outlets at work tables</li>
+          <li class="perk"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 2-hour hold</li>
+        </ul>
+        <h2 class="label">Hours</h2>
+        <table class="hours-table">
+          <caption class="visually-hidden">Opening hours</caption>
+          <tbody>
+            <tr><th scope="row">Mon – Fri</th><td>6:30 AM – 7:00 PM</td></tr>
+            <tr><th scope="row">Saturday</th><td>7:30 AM – 6:00 PM</td></tr>
+            <tr><th scope="row">Sunday</th><td>8:00 AM – 3:00 PM</td></tr>
+          </tbody>
+        </table>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner container">
+      <p class="site-footer__logo">daybreak</p>
+      <address>
+        412 Maple Ave, Charlotte, NC 28203<br>
+        <a href="tel:+17045550182">(704) 555-0182</a> · <a href="mailto:hello@daybreak.coffee">hello@daybreak.coffee</a>
+      </address>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="visit.html">Hours</a></li>
+          <li><a href="reserve.html">Reserve</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
